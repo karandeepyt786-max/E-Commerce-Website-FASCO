@@ -1,0 +1,29 @@
+ -------------------------- PRACTICE --------------------------------------------------------------------------------
+
+1. use the usecallback,useMemo for memoriaztion
+2. use the useContext as the theme mode(dark mode/light mode)
+3. use the HOC for authorization
+
+
+ -------------------------- USER --------------------------------------------------------------------------------
+
+
+1. Order History
+   --> the order history includes the cancel,pending,in progress,finished,replaced,with issue orders
+
+2. Hooks to Create 
+   --> using the isLoggedinOut as the react hook ✅
+   --> custom hook for the loading suspense lazy ✅
+
+3. Cart 
+   --> Finish the Wrap(+10$) operations
+
+ -------------------------- ADMIN --------------------------------------------------------------------------------
+ 
+1. Hooks to Create 
+  --> using the isLoggedinOut as the react hook ✅
+  --> fix the create product UI 
+  --> Page to edit the Product
+  --> Page For looking at the sales  
+
+  
